@@ -1,3 +1,18 @@
-## Hey there! 👋
+## Hi, I'm Edward 👋
 
-I'm Edward, a Computer Science graduate based in England.
+Computer Science graduate (University of Nottingham, 2026), based in the UK and looking for graduate software engineering roles.
+
+I'm interested in assistive technology, LLM agents, and building things that are useful to real people.
+
+### Projects
+
+- **[Muse AAC Blink Input](https://github.com/EdwardSharples/muse-aac-blink-input)**: blink-based switch input for AAC devices using a Muse 2 EEG headset, built to make eye-gaze communication faster.
+- **[LLM Building Navigation](https://github.com/EdwardSharples/llm-building-navigation)**: an experiment testing whether an LLM's world knowledge helps it navigate unseen buildings, compared against a blind baseline.
+
+### Tech
+
+Python, Pygame, pandas, NumPy, SciPy, the Anthropic API
+
+### Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/edward-sharples-5a6652263/) · [Portfolio](https://edwardsharples.github.io/)

@@ -12,6 +12,8 @@ I'm interested in assistive technology, LLM agents, and building things that are
 ### Languages
 ![Languages](https://skillicons.dev/icons?i=py,java,js,c&perline=6)
 
+*SQL (SQLite)*
+
 ### Tools
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,sqlite&perline=6)
 

@@ -11,7 +11,11 @@ I'm interested in assistive technology, LLM agents, and building things that are
 
 ### Tech
 
-[![My Skills](https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,cs,html,css,react,nodejs,git,github,sql)](https://skillicons.dev)
+### Languages
+![Languages](https://skillicons.dev/icons?i=py,java,js,ts,c,cpp&perline=6)
+
+### Tools
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux&perline=6)
 
 ### Get in touch
 

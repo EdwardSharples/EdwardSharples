@@ -11,7 +11,7 @@ I'm interested in assistive technology, LLM agents, and building things that are
 
 ### Tech
 
-Python, Pygame, pandas, NumPy, SciPy, the Anthropic API
+[![My Skills](https://skillicons.dev/icons?i=py,java,js,ts,c,cpp,cs,html,css,react,nodejs,git,github,sql)](https://skillicons.dev)
 
 ### Get in touch
 

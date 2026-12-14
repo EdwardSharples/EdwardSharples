@@ -15,7 +15,7 @@ I'm interested in assistive technology, LLM agents, and building things that are
 *SQL (SQLite)*
 
 ### Tools
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,sqlite&perline=6)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,gitlab,sqlite&perline=6)
 
 ### Get in touch
 

@@ -9,10 +9,10 @@ I'm interested in assistive technology, LLM agents, and building things that are
 - **[Muse AAC Blink Input](https://github.com/EdwardSharples/muse-aac-blink-input)**: blink-based switch input for AAC devices using a Muse 2 EEG headset, built to make eye-gaze communication faster.
 - **[LLM Building Navigation](https://github.com/EdwardSharples/llm-building-navigation)**: an experiment testing whether an LLM's world knowledge helps it navigate unseen buildings, compared against a blind baseline.
 
-### Languages I Know
+### Languages
 ![Languages](https://skillicons.dev/icons?i=py,java,js,c&perline=6)
 
-### Tools I use
+### Tools
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,sqlite&perline=6)
 
 ### Get in touch

@@ -10,7 +10,7 @@ I'm interested in assistive technology, LLM agents, and building things that are
 - **[LLM Building Navigation](https://github.com/EdwardSharples/llm-building-navigation)**: an experiment testing whether an LLM's world knowledge helps it navigate unseen buildings, compared against a blind baseline.
 
 ### Languages I Know
-![Languages](https://skillicons.dev/icons?i=py,java,js,ts,c,cpp&perline=6)
+![Languages](https://skillicons.dev/icons?i=py,java,js,ts,c&perline=6)
 
 ### Tools I use
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,idea,linux&perline=6)
